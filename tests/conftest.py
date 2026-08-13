@@ -34,7 +34,15 @@
 #                                                                              #
 ################################################################################
 
+from sys import modules
+
+import niquests
+
 from . import Framework
+
+# responses is tied to Requests and Niquests is entirely compatible with it.
+# we can fool it without effort.
+modules["requests.adapters"] = niquests.adapters
 
 
 def pytest_addoption(parser):

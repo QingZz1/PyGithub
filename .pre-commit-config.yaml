@@ -32,13 +32,11 @@ repos:
     rev: v2.2.6
     hooks:
       - id: codespell
-        additional_dependencies: [tomli]
 
   - repo: https://github.com/PyCQA/docformatter
     rev: v1.7.5
     hooks:
       - id: docformatter
-        additional_dependencies: [tomli]
         args: ["--in-place"]
 
   - repo: https://github.com/psf/black
